@@ -2644,13 +2644,13 @@
     <CreditDocument>true</CreditDocument>
     <LegalCheque>false</LegalCheque>
     <DetectaFLow>false</DetectaFLow>
-    <PCR p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
-    <PCRP p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
+    <PCR>true</PCR>
+    <PCRP>false</PCRP>
     <Url p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
     <LogoUrl>https://cdn.jsdelivr.net/npm/logos-bancos-br@0/logos/png/75647891.png</LogoUrl>
     <DateOperationStarted>2002-04-22</DateOperationStarted>
     <DateRegistered>2021-05-05T09:11:12.7115434-03:00</DateRegistered>
-    <DateUpdated>2026-10-19T18:25:36.3658218Z</DateUpdated>
+    <DateUpdated>2026-12-02T12:15:38.9881863Z</DateUpdated>
   </bank>
   <bank>
     <COMPE>224</COMPE>
@@ -4625,7 +4625,7 @@
     <DateOperationStarted>2020-03-25</DateOperationStarted>
     <DatePixStarted>2024-04-04 10:00:00</DatePixStarted>
     <DateRegistered>2021-05-05T09:11:12.7115121-03:00</DateRegistered>
-    <DateUpdated>2026-12-01T12:16:06.9232825Z</DateUpdated>
+    <DateUpdated>2026-12-02T12:15:38.9376523Z</DateUpdated>
   </bank>
   <bank>
     <COMPE>374</COMPE>
@@ -7657,13 +7657,13 @@
     <LegalCheque>false</LegalCheque>
     <DetectaFLow>false</DetectaFLow>
     <PCR>true</PCR>
-    <PCRP>false</PCRP>
+    <PCRP>true</PCRP>
     <Url p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
     <LogoUrl p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
     <DateOperationStarted>2023-09-11</DateOperationStarted>
     <DatePixStarted>2023-11-10 17:10:00</DatePixStarted>
     <DateRegistered>2023-09-25T12:28:25.1347541Z</DateRegistered>
-    <DateUpdated>2026-04-30T12:38:33.3534458Z</DateUpdated>
+    <DateUpdated>2026-12-02T12:15:38.9898516Z</DateUpdated>
   </bank>
   <bank>
     <COMPE>551</COMPE>
@@ -11333,13 +11333,13 @@
     <CreditDocument p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
     <LegalCheque>false</LegalCheque>
     <DetectaFLow>false</DetectaFLow>
-    <PCR p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
-    <PCRP p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
+    <PCR>true</PCR>
+    <PCRP>true</PCRP>
     <Url p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
     <LogoUrl p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
     <DateOperationStarted>2026-05-27</DateOperationStarted>
     <DateRegistered>2026-05-21T13:14:14.5972811Z</DateRegistered>
-    <DateUpdated>2026-05-21T13:14:14.5973229Z</DateUpdated>
+    <DateUpdated>2026-12-02T12:15:38.9857593Z</DateUpdated>
   </bank>
   <bank>
     <COMPE>795</COMPE>
