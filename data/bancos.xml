@@ -4625,7 +4625,7 @@
     <DateOperationStarted>2020-03-25</DateOperationStarted>
     <DatePixStarted>2024-04-04 10:00:00</DatePixStarted>
     <DateRegistered>2021-05-05T09:11:12.7115121-03:00</DateRegistered>
-    <DateUpdated>2026-12-02T12:15:38.9376523Z</DateUpdated>
+    <DateUpdated>2026-12-03T12:15:46.04968Z</DateUpdated>
   </bank>
   <bank>
     <COMPE>374</COMPE>
@@ -7488,8 +7488,8 @@
     <COMPE>542</COMPE>
     <ISPB>18189547</ISPB>
     <Document>18.189.547/0001-42</Document>
-    <LongName>CLOUDWALK INSTITUIÇÃO DE PAGAMENTO E SERVICOS LTDA</LongName>
-    <ShortName>CLOUDWALK IP LTDA</ShortName>
+    <LongName>CLOUDWALK INSTITUIÇÃO DE PAGAMENTO E SERVICOS S.A.</LongName>
+    <ShortName>CLOUDWALK IP S.A.</ShortName>
     <Network>RSFN</Network>
     <PixType>DRCT</PixType>
     <Charge p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
@@ -7503,7 +7503,7 @@
     <DateOperationStarted>2023-07-19</DateOperationStarted>
     <DatePixStarted>2023-08-24 16:40:00</DatePixStarted>
     <DateRegistered>2023-09-25T12:28:25.1347534Z</DateRegistered>
-    <DateUpdated>2026-08-20T12:49:46.1600284Z</DateUpdated>
+    <DateUpdated>2026-12-03T12:15:44.5364153Z</DateUpdated>
   </bank>
   <bank>
     <COMPE>543</COMPE>

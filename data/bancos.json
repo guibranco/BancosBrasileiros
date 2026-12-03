@@ -5263,7 +5263,7 @@
     "DateOperationStarted": "2020-03-25",
     "DatePixStarted": "2024-04-04 10:00:00",
     "DateRegistered": "2021-05-05T09:11:12.7115121-03:00",
-    "DateUpdated": "2026-12-02T12:15:38.9376523+00:00"
+    "DateUpdated": "2026-12-03T12:15:46.04968+00:00"
   },
   {
     "COMPE": "374",
@@ -8567,8 +8567,8 @@
     "COMPE": "542",
     "ISPB": "18189547",
     "Document": "18.189.547/0001-42",
-    "LongName": "CLOUDWALK INSTITUIÇÃO DE PAGAMENTO E SERVICOS LTDA",
-    "ShortName": "CLOUDWALK IP LTDA",
+    "LongName": "CLOUDWALK INSTITUIÇÃO DE PAGAMENTO E SERVICOS S.A.",
+    "ShortName": "CLOUDWALK IP S.A.",
     "Network": "RSFN",
     "Type": null,
     "PixType": "DRCT",
@@ -8585,7 +8585,7 @@
     "DateOperationStarted": "2023-07-19",
     "DatePixStarted": "2023-08-24 16:40:00",
     "DateRegistered": "2023-09-25T12:28:25.1347534+00:00",
-    "DateUpdated": "2026-08-20T12:49:46.1600284+00:00"
+    "DateUpdated": "2026-12-03T12:15:44.5364153+00:00"
   },
   {
     "COMPE": "543",
