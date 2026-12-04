@@ -4,6 +4,35 @@
 
 ## Changelog
 
+### 2026-12-03 - [MergeTool](https://github.com/guibranco/BancosBrasileiros-MergeTool)
+
+- Updated 2 banks
+  - 373 - UP.P SEP S.A. - 35.977.097/0001-71
+    - **Products** (CTC): Capital de Giro, Outros Créditos, Pessoal, Troca de Modalidade, Veiculos **->** Consignado, Pessoal
+  - 542 - CLOUDWALK IP S.A. - 18.189.547/0001-42
+    - **LongName** (STR): CLOUDWALK INSTITUIÇÃO DE PAGAMENTO E SERVICOS LTDA **->** CLOUDWALK INSTITUIÇÃO DE PAGAMENTO E SERVICOS S.A.
+    - **ShortName** (STR): CLOUDWALK IP LTDA **->** CLOUDWALK IP S.A.
+
+### 2026-12-02 - [MergeTool](https://github.com/guibranco/BancosBrasileiros-MergeTool)
+
+- Updated 4 banks
+  - 222 - BCO CRÉDIT AGRICOLE BR S.A. - 75.647.891/0001-71
+    - **Pcr** (PCR): Null **->** True
+    - **Pcrp** (PCR): Null **->** False
+  - 373 - UP.P SEP S.A. - 35.977.097/0001-71
+    - **Products** (CTC): Capital de Giro, Outros Créditos, Pessoal, Troca de Modalidade, Veiculos **->** Consignado, Pessoal
+  - 550 - BEETELLER IP LTDA. - 32.074.986/0001-30
+    - **Pcrp** (PCR): False **->** True
+  - 794 - ATUAL CC LTDA - 44.323.831/0001-70
+    - **Pcr** (PCR): Null **->** True
+    - **Pcrp** (PCR): Null **->** True
+
+### 2026-12-01 - [MergeTool](https://github.com/guibranco/BancosBrasileiros-MergeTool)
+
+- Updated 1 bank
+  - 373 - UP.P SEP S.A. - 35.977.097/0001-71
+    - **Products** (CTC): Capital de Giro, Outros Créditos, Pessoal, Troca de Modalidade, Veiculos **->** Consignado, Pessoal
+
 ### 2026-11-30 - [MergeTool](https://github.com/guibranco/BancosBrasileiros-MergeTool)
 
 - Updated 1 bank
