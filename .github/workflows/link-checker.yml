@@ -47,7 +47,7 @@ jobs:
             - name: Acquire WireGuard lock
               id: wireguard-lock
               if: github.event_name != 'pull_request' || steps.filter.outputs.relevant == 'true'
-              uses: guibranco/github-artifact-lock-action@v3.0.24
+              uses: guibranco/github-artifact-lock-action@v3.0.26
               with:
                   lock-name: wireguard-tunnel
                   retry-wait: 30
@@ -121,7 +121,7 @@ jobs:
               # Only release a lock this run actually acquired, otherwise we would delete
               # the lock artifact held by another run.
               if: always() && steps.wireguard-lock.outcome == 'success'
-              uses: guibranco/github-artifact-lock-action/release-lock@v3.0.24
+              uses: guibranco/github-artifact-lock-action/release-lock@v3.0.26
               with:
                   lock-name: wireguard-tunnel
 
