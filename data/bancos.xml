@@ -4625,7 +4625,7 @@
     <DateOperationStarted>2020-03-25</DateOperationStarted>
     <DatePixStarted>2024-04-04 10:00:00</DatePixStarted>
     <DateRegistered>2021-05-05T09:11:12.7115121-03:00</DateRegistered>
-    <DateUpdated>2026-12-04T12:11:38.0434348Z</DateUpdated>
+    <DateUpdated>2026-12-05T12:10:57.236763Z</DateUpdated>
   </bank>
   <bank>
     <COMPE>374</COMPE>
@@ -9761,14 +9761,14 @@
     <CreditDocument p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
     <LegalCheque>false</LegalCheque>
     <DetectaFLow>false</DetectaFLow>
-    <PCR p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
-    <PCRP p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
+    <PCR>true</PCR>
+    <PCRP>false</PCRP>
     <Url p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
     <LogoUrl p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
     <DateOperationStarted>2026-03-25</DateOperationStarted>
     <DatePixStarted>2026-09-11 10:10:00</DatePixStarted>
     <DateRegistered>2026-03-19T12:16:47.6523154Z</DateRegistered>
-    <DateUpdated>2026-09-14T17:50:47.6290462Z</DateUpdated>
+    <DateUpdated>2026-12-05T12:10:57.2755738Z</DateUpdated>
   </bank>
   <bank>
     <COMPE>684</COMPE>
@@ -9843,14 +9843,14 @@
     <CreditDocument p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
     <LegalCheque>false</LegalCheque>
     <DetectaFLow>false</DetectaFLow>
-    <PCR p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
-    <PCRP p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
+    <PCR>true</PCR>
+    <PCRP>false</PCRP>
     <Url p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
     <LogoUrl p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
     <DateOperationStarted>2025-06-10</DateOperationStarted>
     <DatePixStarted>2025-08-04 14:00:00</DatePixStarted>
     <DateRegistered>2025-06-04T12:09:36.0386299Z</DateRegistered>
-    <DateUpdated>2025-07-29T23:11:13.1989561Z</DateUpdated>
+    <DateUpdated>2026-12-05T12:10:57.2777254Z</DateUpdated>
   </bank>
   <bank>
     <COMPE>688</COMPE>
