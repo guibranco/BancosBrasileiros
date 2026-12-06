@@ -5263,7 +5263,7 @@
     "DateOperationStarted": "2020-03-25",
     "DatePixStarted": "2024-04-04 10:00:00",
     "DateRegistered": "2021-05-05T09:11:12.7115121-03:00",
-    "DateUpdated": "2026-12-04T12:11:38.0434348+00:00"
+    "DateUpdated": "2026-12-05T12:10:57.236763+00:00"
   },
   {
     "COMPE": "374",
@@ -11200,8 +11200,8 @@
     "CreditDocument": null,
     "LegalCheque": false,
     "DetectaFlow": false,
-    "PCR": null,
-    "PCRP": null,
+    "PCR": true,
+    "PCRP": false,
     "SalaryPortability": null,
     "Products": null,
     "Url": null,
@@ -11209,7 +11209,7 @@
     "DateOperationStarted": "2026-03-25",
     "DatePixStarted": "2026-09-11 10:10:00",
     "DateRegistered": "2026-03-19T12:16:47.6523154+00:00",
-    "DateUpdated": "2026-09-14T17:50:47.6290462+00:00"
+    "DateUpdated": "2026-12-05T12:10:57.2755738+00:00"
   },
   {
     "COMPE": "684",
@@ -11296,8 +11296,8 @@
     "CreditDocument": null,
     "LegalCheque": false,
     "DetectaFlow": false,
-    "PCR": null,
-    "PCRP": null,
+    "PCR": true,
+    "PCRP": false,
     "SalaryPortability": null,
     "Products": null,
     "Url": null,
@@ -11305,7 +11305,7 @@
     "DateOperationStarted": "2025-06-10",
     "DatePixStarted": "2025-08-04 14:00:00",
     "DateRegistered": "2025-06-04T12:09:36.0386299+00:00",
-    "DateUpdated": "2025-07-29T23:11:13.1989561+00:00"
+    "DateUpdated": "2026-12-05T12:10:57.2777254+00:00"
   },
   {
     "COMPE": "688",
