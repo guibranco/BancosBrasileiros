@@ -3531,8 +3531,8 @@
     "COMPE": "274",
     "ISPB": "11581339",
     "Document": "11.581.339/0001-45",
-    "LongName": "BMP SOCIEDADE DE CRÉDITO AO MICROEMPREENDEDOR E A EMPRESA DE PEQUENO PORTE LTDA.",
-    "ShortName": "BMP SCMEPP LTDA",
+    "LongName": "BMP SOCIEDADE DE CRÉDITO AO MICROEMPREENDEDOR E A EMPRESA DE PEQUENO PORTE LTDA. - EM LIQUIDAÇÃO EXTRAJUDICIAL",
+    "ShortName": "BMP SCMEPP LTDA - EM LIQUIDAÇÃO EXTRAJUDICIAL",
     "Network": "RSFN",
     "Type": null,
     "PixType": "DRCT",
@@ -3554,7 +3554,7 @@
     "DateOperationStarted": "2019-09-10",
     "DatePixStarted": "2020-11-03 06:30:00",
     "DateRegistered": "2021-05-05T09:11:12.7114738-03:00",
-    "DateUpdated": "2026-08-20T12:49:46.1592988+00:00"
+    "DateUpdated": "2026-12-07T12:12:01.9758177+00:00"
   },
   {
     "COMPE": "276",
@@ -5263,7 +5263,7 @@
     "DateOperationStarted": "2020-03-25",
     "DatePixStarted": "2024-04-04 10:00:00",
     "DateRegistered": "2021-05-05T09:11:12.7115121-03:00",
-    "DateUpdated": "2026-12-06T12:11:10.7036131+00:00"
+    "DateUpdated": "2026-12-07T12:12:03.2103539+00:00"
   },
   {
     "COMPE": "374",
@@ -8295,8 +8295,8 @@
     "COMPE": "531",
     "ISPB": "34337707",
     "Document": "34.337.707/0001-00",
-    "LongName": "BMP SOCIEDADE DE CRÉDITO DIRETO S.A",
-    "ShortName": "BMP SCD S.A.",
+    "LongName": "BMP SOCIEDADE DE CRÉDITO DIRETO S.A - EM LIQUIDAÇÃO EXTRAJUDICIAL",
+    "ShortName": "BMP SCD S.A. - EM LIQUIDAÇÃO EXTRAJUDICIAL",
     "Network": "RSFN",
     "Type": null,
     "PixType": "DRCT",
@@ -8319,7 +8319,7 @@
     "DateOperationStarted": "2023-05-22",
     "DatePixStarted": "2025-01-08 08:00:00",
     "DateRegistered": "2023-09-25T12:28:25.1347544+00:00",
-    "DateUpdated": "2026-10-19T18:25:36.3643093+00:00"
+    "DateUpdated": "2026-12-07T12:12:01.9777606+00:00"
   },
   {
     "COMPE": "532",
@@ -9222,8 +9222,8 @@
     "COMPE": "569",
     "ISPB": "12473687",
     "Document": "12.473.687/0001-61",
-    "LongName": "CONTA PRONTA INSTITUICAO DE PAGAMENTO LTDA",
-    "ShortName": "CONTA PRONTA IP",
+    "LongName": "CONTA PRONTA INSTITUICAO DE PAGAMENTO LTDA - EM LIQUIDAÇÃO EXTRAJUDICIAL",
+    "ShortName": "CONTA PRONTA IP - EM LIQUIDAÇÃO EXTRAJUDICIAL",
     "Network": "RSFN",
     "Type": null,
     "PixType": "DRCT",
@@ -9240,7 +9240,7 @@
     "DateOperationStarted": "2023-10-31",
     "DatePixStarted": "2025-01-20 10:00:00",
     "DateRegistered": "2023-10-25T12:06:22.8368523+00:00",
-    "DateUpdated": "2025-01-08T12:08:14.4195839+00:00"
+    "DateUpdated": "2026-12-07T12:12:01.9761849+00:00"
   },
   {
     "COMPE": "571",
