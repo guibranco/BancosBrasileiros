@@ -4625,7 +4625,7 @@
     <DateOperationStarted>2020-03-25</DateOperationStarted>
     <DatePixStarted>2024-04-04 10:00:00</DatePixStarted>
     <DateRegistered>2021-05-05T09:11:12.7115121-03:00</DateRegistered>
-    <DateUpdated>2026-12-07T12:12:03.2103539Z</DateUpdated>
+    <DateUpdated>2026-12-08T12:11:38.6403617Z</DateUpdated>
   </bank>
   <bank>
     <COMPE>374</COMPE>
@@ -11498,5 +11498,24 @@
     <DateOperationStarted>2026-11-27</DateOperationStarted>
     <DateRegistered>2026-11-23T19:53:37.1952273Z</DateRegistered>
     <DateUpdated>2026-11-23T19:53:37.1952443Z</DateUpdated>
+  </bank>
+  <bank>
+    <COMPE>810</COMPE>
+    <ISPB>59379565</ISPB>
+    <Document>59.379.565/0001-74</Document>
+    <LongName>99PAY SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO S.A.</LongName>
+    <ShortName>99PAY SCFI</ShortName>
+    <Network>Internet</Network>
+    <Charge p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
+    <CreditDocument p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
+    <LegalCheque>false</LegalCheque>
+    <DetectaFLow>false</DetectaFLow>
+    <PCR p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
+    <PCRP p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
+    <Url p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
+    <LogoUrl p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
+    <DateOperationStarted>2026-12-14</DateOperationStarted>
+    <DateRegistered>2026-12-08T12:11:38.6717309Z</DateRegistered>
+    <DateUpdated>2026-12-08T12:11:38.6717536Z</DateUpdated>
   </bank>
 </banks>
