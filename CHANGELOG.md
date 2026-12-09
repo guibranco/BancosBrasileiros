@@ -4,6 +4,88 @@
 
 ## Changelog
 
+### 2026-12-09 - [MergeTool](https://github.com/guibranco/BancosBrasileiros-MergeTool)
+
+- Updated 1 bank
+  - 373 - UP.P SEP S.A. - 35.977.097/0001-71
+    - **Products** (CTC): Capital de Giro, Outros Créditos, Pessoal, Troca de Modalidade, Veiculos **->** Consignado, Pessoal
+
+### 2026-12-08 - [MergeTool](https://github.com/guibranco/BancosBrasileiros-MergeTool)
+
+- Added 1 bank
+  - 810 - 99PAY SCFI - 59.379.565/0001-74
+- Updated 1 bank
+  - 373 - UP.P SEP S.A. - 35.977.097/0001-71
+    - **Products** (CTC): Capital de Giro, Outros Créditos, Pessoal, Troca de Modalidade, Veiculos **->** Consignado, Pessoal
+
+### 2026-12-07 - [MergeTool](https://github.com/guibranco/BancosBrasileiros-MergeTool)
+
+- Updated 4 banks
+  - 274 - BMP SCMEPP LTDA - EM LIQUIDAÇÃO EXTRAJUDICIAL - 11.581.339/0001-45
+    - **LongName** (STR): BMP SOCIEDADE DE CRÉDITO AO MICROEMPREENDEDOR E A EMPRESA DE PEQUENO PORTE LTDA. **->** BMP SOCIEDADE DE CRÉDITO AO MICROEMPREENDEDOR E A EMPRESA DE PEQUENO PORTE LTDA. - EM LIQUIDAÇÃO EXTRAJUDICIAL
+    - **ShortName** (STR): BMP SCMEPP LTDA **->** BMP SCMEPP LTDA - EM LIQUIDAÇÃO EXTRAJUDICIAL
+  - 373 - UP.P SEP S.A. - 35.977.097/0001-71
+    - **Products** (CTC): Capital de Giro, Outros Créditos, Pessoal, Troca de Modalidade, Veiculos **->** Consignado, Pessoal
+  - 531 - BMP SCD S.A. - EM LIQUIDAÇÃO EXTRAJUDICIAL - 34.337.707/0001-00
+    - **LongName** (STR): BMP SOCIEDADE DE CRÉDITO DIRETO S.A **->** BMP SOCIEDADE DE CRÉDITO DIRETO S.A - EM LIQUIDAÇÃO EXTRAJUDICIAL
+    - **ShortName** (STR): BMP SCD S.A. **->** BMP SCD S.A. - EM LIQUIDAÇÃO EXTRAJUDICIAL
+  - 569 - CONTA PRONTA IP - EM LIQUIDAÇÃO EXTRAJUDICIAL - 12.473.687/0001-61
+    - **LongName** (STR): CONTA PRONTA INSTITUICAO DE PAGAMENTO LTDA **->** CONTA PRONTA INSTITUICAO DE PAGAMENTO LTDA - EM LIQUIDAÇÃO EXTRAJUDICIAL
+    - **ShortName** (STR): CONTA PRONTA IP **->** CONTA PRONTA IP - EM LIQUIDAÇÃO EXTRAJUDICIAL
+
+### 2026-12-06 - [MergeTool](https://github.com/guibranco/BancosBrasileiros-MergeTool)
+
+- Updated 1 bank
+  - 373 - UP.P SEP S.A. - 35.977.097/0001-71
+    - **Products** (CTC): Capital de Giro, Outros Créditos, Pessoal, Troca de Modalidade, Veiculos **->** Consignado, Pessoal
+
+### 2026-12-05 - [MergeTool](https://github.com/guibranco/BancosBrasileiros-MergeTool)
+
+- Updated 3 banks
+  - 373 - UP.P SEP S.A. - 35.977.097/0001-71
+    - **Products** (CTC): Capital de Giro, Outros Créditos, Pessoal, Troca de Modalidade, Veiculos **->** Consignado, Pessoal
+  - 683 - BRASIL CASH IP S.A. - 30.507.541/0001-71
+    - **Pcr** (PCR): Null **->** True
+    - **Pcrp** (PCR): Null **->** False
+  - 687 - INCO SEP S.A. - 35.340.796/0001-06
+    - **Pcr** (PCR): Null **->** True
+    - **Pcrp** (PCR): Null **->** False
+
+### 2026-12-04 - [MergeTool](https://github.com/guibranco/BancosBrasileiros-MergeTool)
+
+- Updated 1 bank
+  - 373 - UP.P SEP S.A. - 35.977.097/0001-71
+    - **Products** (CTC): Capital de Giro, Outros Créditos, Pessoal, Troca de Modalidade, Veiculos **->** Consignado, Pessoal
+
+### 2026-12-03 - [MergeTool](https://github.com/guibranco/BancosBrasileiros-MergeTool)
+
+- Updated 2 banks
+  - 373 - UP.P SEP S.A. - 35.977.097/0001-71
+    - **Products** (CTC): Capital de Giro, Outros Créditos, Pessoal, Troca de Modalidade, Veiculos **->** Consignado, Pessoal
+  - 542 - CLOUDWALK IP S.A. - 18.189.547/0001-42
+    - **LongName** (STR): CLOUDWALK INSTITUIÇÃO DE PAGAMENTO E SERVICOS LTDA **->** CLOUDWALK INSTITUIÇÃO DE PAGAMENTO E SERVICOS S.A.
+    - **ShortName** (STR): CLOUDWALK IP LTDA **->** CLOUDWALK IP S.A.
+
+### 2026-12-02 - [MergeTool](https://github.com/guibranco/BancosBrasileiros-MergeTool)
+
+- Updated 4 banks
+  - 222 - BCO CRÉDIT AGRICOLE BR S.A. - 75.647.891/0001-71
+    - **Pcr** (PCR): Null **->** True
+    - **Pcrp** (PCR): Null **->** False
+  - 373 - UP.P SEP S.A. - 35.977.097/0001-71
+    - **Products** (CTC): Capital de Giro, Outros Créditos, Pessoal, Troca de Modalidade, Veiculos **->** Consignado, Pessoal
+  - 550 - BEETELLER IP LTDA. - 32.074.986/0001-30
+    - **Pcrp** (PCR): False **->** True
+  - 794 - ATUAL CC LTDA - 44.323.831/0001-70
+    - **Pcr** (PCR): Null **->** True
+    - **Pcrp** (PCR): Null **->** True
+
+### 2026-12-01 - [MergeTool](https://github.com/guibranco/BancosBrasileiros-MergeTool)
+
+- Updated 1 bank
+  - 373 - UP.P SEP S.A. - 35.977.097/0001-71
+    - **Products** (CTC): Capital de Giro, Outros Créditos, Pessoal, Troca de Modalidade, Veiculos **->** Consignado, Pessoal
+
 ### 2026-11-30 - [MergeTool](https://github.com/guibranco/BancosBrasileiros-MergeTool)
 
 - Updated 1 bank
