@@ -2994,8 +2994,8 @@
     "CreditDocument": true,
     "LegalCheque": false,
     "DetectaFlow": false,
-    "PCR": null,
-    "PCRP": null,
+    "PCR": true,
+    "PCRP": false,
     "SalaryPortability": null,
     "Products": null,
     "Url": null,
@@ -3003,7 +3003,7 @@
     "DateOperationStarted": "2002-04-22",
     "DatePixStarted": null,
     "DateRegistered": "2021-05-05T09:11:12.7115434-03:00",
-    "DateUpdated": "2026-10-19T18:25:36.3658218+00:00"
+    "DateUpdated": "2026-12-02T12:15:38.9881863+00:00"
   },
   {
     "COMPE": "224",
@@ -3531,8 +3531,8 @@
     "COMPE": "274",
     "ISPB": "11581339",
     "Document": "11.581.339/0001-45",
-    "LongName": "BMP SOCIEDADE DE CRÉDITO AO MICROEMPREENDEDOR E A EMPRESA DE PEQUENO PORTE LTDA.",
-    "ShortName": "BMP SCMEPP LTDA",
+    "LongName": "BMP SOCIEDADE DE CRÉDITO AO MICROEMPREENDEDOR E A EMPRESA DE PEQUENO PORTE LTDA. - EM LIQUIDAÇÃO EXTRAJUDICIAL",
+    "ShortName": "BMP SCMEPP LTDA - EM LIQUIDAÇÃO EXTRAJUDICIAL",
     "Network": "RSFN",
     "Type": null,
     "PixType": "DRCT",
@@ -3554,7 +3554,7 @@
     "DateOperationStarted": "2019-09-10",
     "DatePixStarted": "2020-11-03 06:30:00",
     "DateRegistered": "2021-05-05T09:11:12.7114738-03:00",
-    "DateUpdated": "2026-08-20T12:49:46.1592988+00:00"
+    "DateUpdated": "2026-12-07T12:12:01.9758177+00:00"
   },
   {
     "COMPE": "276",
@@ -5263,7 +5263,7 @@
     "DateOperationStarted": "2020-03-25",
     "DatePixStarted": "2024-04-04 10:00:00",
     "DateRegistered": "2021-05-05T09:11:12.7115121-03:00",
-    "DateUpdated": "2026-11-30T12:12:26.3268381+00:00"
+    "DateUpdated": "2026-12-09T12:14:05.8106339+00:00"
   },
   {
     "COMPE": "374",
@@ -8295,8 +8295,8 @@
     "COMPE": "531",
     "ISPB": "34337707",
     "Document": "34.337.707/0001-00",
-    "LongName": "BMP SOCIEDADE DE CRÉDITO DIRETO S.A",
-    "ShortName": "BMP SCD S.A.",
+    "LongName": "BMP SOCIEDADE DE CRÉDITO DIRETO S.A - EM LIQUIDAÇÃO EXTRAJUDICIAL",
+    "ShortName": "BMP SCD S.A. - EM LIQUIDAÇÃO EXTRAJUDICIAL",
     "Network": "RSFN",
     "Type": null,
     "PixType": "DRCT",
@@ -8319,7 +8319,7 @@
     "DateOperationStarted": "2023-05-22",
     "DatePixStarted": "2025-01-08 08:00:00",
     "DateRegistered": "2023-09-25T12:28:25.1347544+00:00",
-    "DateUpdated": "2026-10-19T18:25:36.3643093+00:00"
+    "DateUpdated": "2026-12-07T12:12:01.9777606+00:00"
   },
   {
     "COMPE": "532",
@@ -8567,8 +8567,8 @@
     "COMPE": "542",
     "ISPB": "18189547",
     "Document": "18.189.547/0001-42",
-    "LongName": "CLOUDWALK INSTITUIÇÃO DE PAGAMENTO E SERVICOS LTDA",
-    "ShortName": "CLOUDWALK IP LTDA",
+    "LongName": "CLOUDWALK INSTITUIÇÃO DE PAGAMENTO E SERVICOS S.A.",
+    "ShortName": "CLOUDWALK IP S.A.",
     "Network": "RSFN",
     "Type": null,
     "PixType": "DRCT",
@@ -8585,7 +8585,7 @@
     "DateOperationStarted": "2023-07-19",
     "DatePixStarted": "2023-08-24 16:40:00",
     "DateRegistered": "2023-09-25T12:28:25.1347534+00:00",
-    "DateUpdated": "2026-08-20T12:49:46.1600284+00:00"
+    "DateUpdated": "2026-12-03T12:15:44.5364153+00:00"
   },
   {
     "COMPE": "543",
@@ -8769,7 +8769,7 @@
     "LegalCheque": false,
     "DetectaFlow": false,
     "PCR": true,
-    "PCRP": false,
+    "PCRP": true,
     "SalaryPortability": null,
     "Products": null,
     "Url": null,
@@ -8777,7 +8777,7 @@
     "DateOperationStarted": "2023-09-11",
     "DatePixStarted": "2023-11-10 17:10:00",
     "DateRegistered": "2023-09-25T12:28:25.1347541+00:00",
-    "DateUpdated": "2026-04-30T12:38:33.3534458+00:00"
+    "DateUpdated": "2026-12-02T12:15:38.9898516+00:00"
   },
   {
     "COMPE": "551",
@@ -9222,8 +9222,8 @@
     "COMPE": "569",
     "ISPB": "12473687",
     "Document": "12.473.687/0001-61",
-    "LongName": "CONTA PRONTA INSTITUICAO DE PAGAMENTO LTDA",
-    "ShortName": "CONTA PRONTA IP",
+    "LongName": "CONTA PRONTA INSTITUICAO DE PAGAMENTO LTDA - EM LIQUIDAÇÃO EXTRAJUDICIAL",
+    "ShortName": "CONTA PRONTA IP - EM LIQUIDAÇÃO EXTRAJUDICIAL",
     "Network": "RSFN",
     "Type": null,
     "PixType": "DRCT",
@@ -9240,7 +9240,7 @@
     "DateOperationStarted": "2023-10-31",
     "DatePixStarted": "2025-01-20 10:00:00",
     "DateRegistered": "2023-10-25T12:06:22.8368523+00:00",
-    "DateUpdated": "2025-01-08T12:08:14.4195839+00:00"
+    "DateUpdated": "2026-12-07T12:12:01.9761849+00:00"
   },
   {
     "COMPE": "571",
@@ -11200,8 +11200,8 @@
     "CreditDocument": null,
     "LegalCheque": false,
     "DetectaFlow": false,
-    "PCR": null,
-    "PCRP": null,
+    "PCR": true,
+    "PCRP": false,
     "SalaryPortability": null,
     "Products": null,
     "Url": null,
@@ -11209,7 +11209,7 @@
     "DateOperationStarted": "2026-03-25",
     "DatePixStarted": "2026-09-11 10:10:00",
     "DateRegistered": "2026-03-19T12:16:47.6523154+00:00",
-    "DateUpdated": "2026-09-14T17:50:47.6290462+00:00"
+    "DateUpdated": "2026-12-05T12:10:57.2755738+00:00"
   },
   {
     "COMPE": "684",
@@ -11296,8 +11296,8 @@
     "CreditDocument": null,
     "LegalCheque": false,
     "DetectaFlow": false,
-    "PCR": null,
-    "PCRP": null,
+    "PCR": true,
+    "PCRP": false,
     "SalaryPortability": null,
     "Products": null,
     "Url": null,
@@ -11305,7 +11305,7 @@
     "DateOperationStarted": "2025-06-10",
     "DatePixStarted": "2025-08-04 14:00:00",
     "DateRegistered": "2025-06-04T12:09:36.0386299+00:00",
-    "DateUpdated": "2025-07-29T23:11:13.1989561+00:00"
+    "DateUpdated": "2026-12-05T12:10:57.2777254+00:00"
   },
   {
     "COMPE": "688",
@@ -13015,8 +13015,8 @@
     "CreditDocument": null,
     "LegalCheque": false,
     "DetectaFlow": false,
-    "PCR": null,
-    "PCRP": null,
+    "PCR": true,
+    "PCRP": true,
     "SalaryPortability": null,
     "Products": null,
     "Url": null,
@@ -13024,7 +13024,7 @@
     "DateOperationStarted": "2026-05-27",
     "DatePixStarted": null,
     "DateRegistered": "2026-05-21T13:14:14.5972811+00:00",
-    "DateUpdated": "2026-05-21T13:14:14.5973229+00:00"
+    "DateUpdated": "2026-12-02T12:15:38.9857593+00:00"
   },
   {
     "COMPE": "795",
@@ -13217,5 +13217,29 @@
     "DatePixStarted": null,
     "DateRegistered": "2026-11-23T19:53:37.1952273+00:00",
     "DateUpdated": "2026-11-23T19:53:37.1952443+00:00"
+  },
+  {
+    "COMPE": "810",
+    "ISPB": "59379565",
+    "Document": "59.379.565/0001-74",
+    "LongName": "99PAY SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO S.A.",
+    "ShortName": "99PAY SCFI",
+    "Network": "Internet",
+    "Type": null,
+    "PixType": null,
+    "Charge": null,
+    "CreditDocument": null,
+    "LegalCheque": false,
+    "DetectaFlow": false,
+    "PCR": null,
+    "PCRP": null,
+    "SalaryPortability": null,
+    "Products": null,
+    "Url": null,
+    "LogoUrl": null,
+    "DateOperationStarted": "2026-12-14",
+    "DatePixStarted": null,
+    "DateRegistered": "2026-12-08T12:11:38.6717309+00:00",
+    "DateUpdated": "2026-12-08T12:11:38.6717536+00:00"
   }
 ]
