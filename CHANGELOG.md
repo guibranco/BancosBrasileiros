@@ -4,6 +4,15 @@
 
 ## Changelog
 
+### 2026-12-10 - [MergeTool](https://github.com/guibranco/BancosBrasileiros-MergeTool)
+
+- Updated 2 banks
+  - 373 - UP.P SEP S.A. - 35.977.097/0001-71
+    - **Products** (CTC): Capital de Giro, Outros Créditos, Pessoal, Troca de Modalidade, Veiculos **->** Consignado, Pessoal
+  - 697 - JM SCC LTDA - 45.056.494/0001-64
+    - **LongName** (STR): JM CORRETORA DE CÂMBIO LTDA. **->** JM SOCIEDADE CORRETORA DE CÂMBIO LTDA.
+    - **ShortName** (STR): JM CORRETORA DE CÂMBIO **->** JM SCC LTDA
+
 ### 2026-12-09 - [MergeTool](https://github.com/guibranco/BancosBrasileiros-MergeTool)
 
 - Updated 1 bank

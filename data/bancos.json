@@ -5263,7 +5263,7 @@
     "DateOperationStarted": "2020-03-25",
     "DatePixStarted": "2024-04-04 10:00:00",
     "DateRegistered": "2021-05-05T09:11:12.7115121-03:00",
-    "DateUpdated": "2026-12-09T12:14:05.8106339+00:00"
+    "DateUpdated": "2026-12-10T12:14:00.5691122+00:00"
   },
   {
     "COMPE": "374",
@@ -11527,8 +11527,8 @@
     "COMPE": "697",
     "ISPB": "45056494",
     "Document": "45.056.494/0001-64",
-    "LongName": "JM CORRETORA DE CÂMBIO LTDA.",
-    "ShortName": "JM CORRETORA DE CÂMBIO",
+    "LongName": "JM SOCIEDADE CORRETORA DE CÂMBIO LTDA.",
+    "ShortName": "JM SCC LTDA",
     "Network": "RSFN",
     "Type": null,
     "PixType": null,
@@ -11545,7 +11545,7 @@
     "DateOperationStarted": "2025-10-07",
     "DatePixStarted": null,
     "DateRegistered": "2025-10-01T12:41:54.0163983+00:00",
-    "DateUpdated": "2025-12-02T12:10:25.7611264+00:00"
+    "DateUpdated": "2026-12-10T12:13:59.0308885+00:00"
   },
   {
     "COMPE": "698",

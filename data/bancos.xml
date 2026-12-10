@@ -4625,7 +4625,7 @@
     <DateOperationStarted>2020-03-25</DateOperationStarted>
     <DatePixStarted>2024-04-04 10:00:00</DatePixStarted>
     <DateRegistered>2021-05-05T09:11:12.7115121-03:00</DateRegistered>
-    <DateUpdated>2026-12-09T12:14:05.8106339Z</DateUpdated>
+    <DateUpdated>2026-12-10T12:14:00.5691122Z</DateUpdated>
   </bank>
   <bank>
     <COMPE>374</COMPE>
@@ -10039,8 +10039,8 @@
     <COMPE>697</COMPE>
     <ISPB>45056494</ISPB>
     <Document>45.056.494/0001-64</Document>
-    <LongName>JM CORRETORA DE CÂMBIO LTDA.</LongName>
-    <ShortName>JM CORRETORA DE CÂMBIO</ShortName>
+    <LongName>JM SOCIEDADE CORRETORA DE CÂMBIO LTDA.</LongName>
+    <ShortName>JM SCC LTDA</ShortName>
     <Network>RSFN</Network>
     <Charge p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
     <CreditDocument p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
@@ -10052,7 +10052,7 @@
     <LogoUrl p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
     <DateOperationStarted>2025-10-07</DateOperationStarted>
     <DateRegistered>2025-10-01T12:41:54.0163983Z</DateRegistered>
-    <DateUpdated>2025-12-02T12:10:25.7611264Z</DateUpdated>
+    <DateUpdated>2026-12-10T12:13:59.0308885Z</DateUpdated>
   </bank>
   <bank>
     <COMPE>698</COMPE>
