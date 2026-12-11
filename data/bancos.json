@@ -5263,7 +5263,7 @@
     "DateOperationStarted": "2020-03-25",
     "DatePixStarted": "2024-04-04 10:00:00",
     "DateRegistered": "2021-05-05T09:11:12.7115121-03:00",
-    "DateUpdated": "2026-12-10T12:14:00.5691122+00:00"
+    "DateUpdated": "2026-12-11T12:13:11.3324727+00:00"
   },
   {
     "COMPE": "374",
@@ -12770,7 +12770,7 @@
     "ShortName": "PINPAG IP S.A.",
     "Network": "RSFN",
     "Type": null,
-    "PixType": "IDRT",
+    "PixType": "DRCT",
     "Charge": null,
     "CreditDocument": null,
     "LegalCheque": false,
@@ -12782,9 +12782,9 @@
     "Url": null,
     "LogoUrl": null,
     "DateOperationStarted": "2026-11-30",
-    "DatePixStarted": "2024-05-06 09:22:34",
+    "DatePixStarted": "2026-12-10 10:10:00",
     "DateRegistered": "2026-11-24T21:58:43.9411656+00:00",
-    "DateUpdated": "2026-11-24T21:58:43.0514934+00:00"
+    "DateUpdated": "2026-12-11T12:13:10.6743281+00:00"
   },
   {
     "COMPE": "785",
