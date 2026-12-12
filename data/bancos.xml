@@ -4625,7 +4625,7 @@
     <DateOperationStarted>2020-03-25</DateOperationStarted>
     <DatePixStarted>2024-04-04 10:00:00</DatePixStarted>
     <DateRegistered>2021-05-05T09:11:12.7115121-03:00</DateRegistered>
-    <DateUpdated>2026-12-11T12:13:11.3324727Z</DateUpdated>
+    <DateUpdated>2026-12-12T12:12:29.2803716Z</DateUpdated>
   </bank>
   <bank>
     <COMPE>374</COMPE>
@@ -9406,14 +9406,14 @@
     <CreditDocument p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
     <LegalCheque>false</LegalCheque>
     <DetectaFLow>false</DetectaFLow>
-    <PCR p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
-    <PCRP p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
+    <PCR>true</PCR>
+    <PCRP>false</PCRP>
     <Url p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
     <LogoUrl>https://cdn.jsdelivr.net/npm/logos-bancos-br@0/logos/png/20018183.png</LogoUrl>
     <DateOperationStarted>2024-11-25</DateOperationStarted>
     <DatePixStarted>2025-10-23 10:10:00</DatePixStarted>
     <DateRegistered>2024-11-20T12:08:13.9187948Z</DateRegistered>
-    <DateUpdated>2026-08-20T12:49:46.1603166Z</DateUpdated>
+    <DateUpdated>2026-12-12T12:12:29.3218631Z</DateUpdated>
   </bank>
   <bank>
     <COMPE>667</COMPE>
