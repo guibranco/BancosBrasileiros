@@ -1,4 +1,5 @@
 ailos\.coop\.br
+abcbrasil\.com\.br
 bancoamazonia\.com\.br
 bancoarbi\.com\.br
 bancobmg\.com\.br
@@ -39,7 +40,11 @@ github\.com\/.+
 github\.com\/ghost
 haitongib\.com\.br
 hipercard\.com\.br
+bny\.com
+bv\.com\.br
+nbcbank\.com\.br
 https?:\/\/localhost
+bancoinbursa\.com
 icbc\.com\.cn
 itau\.com\.br
 lecca\.com\.br
