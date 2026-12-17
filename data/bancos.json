@@ -5263,7 +5263,7 @@
     "DateOperationStarted": "2020-03-25",
     "DatePixStarted": "2024-04-04 10:00:00",
     "DateRegistered": "2021-05-05T09:11:12.7115121-03:00",
-    "DateUpdated": "2026-12-15T12:13:58.5703952+00:00"
+    "DateUpdated": "2026-12-16T12:10:21.6331728+00:00"
   },
   {
     "COMPE": "374",
@@ -8349,8 +8349,8 @@
     "COMPE": "533",
     "ISPB": "22575466",
     "Document": "22.575.466/0001-58",
-    "LongName": "SRM BANK INSTITUIÇÃO DE PAGAMENTO S/A",
-    "ShortName": "SRM BANK",
+    "LongName": "SRM INSTITUIÇÃO DE PAGAMENTO S.A.",
+    "ShortName": "SRM IP S.A.",
     "Network": "RSFN",
     "Type": null,
     "PixType": "DRCT",
@@ -8367,7 +8367,7 @@
     "DateOperationStarted": "2023-07-17",
     "DatePixStarted": "2025-08-04 09:00:00",
     "DateRegistered": "2023-09-25T12:28:25.1347537+00:00",
-    "DateUpdated": "2025-08-09T12:08:53.5670405+00:00"
+    "DateUpdated": "2026-12-16T12:10:19.6129113+00:00"
   },
   {
     "COMPE": "534",
