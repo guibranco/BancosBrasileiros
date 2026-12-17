@@ -4625,7 +4625,7 @@
     <DateOperationStarted>2020-03-25</DateOperationStarted>
     <DatePixStarted>2024-04-04 10:00:00</DatePixStarted>
     <DateRegistered>2021-05-05T09:11:12.7115121-03:00</DateRegistered>
-    <DateUpdated>2026-12-15T12:13:58.5703952Z</DateUpdated>
+    <DateUpdated>2026-12-16T12:10:21.6331728Z</DateUpdated>
   </bank>
   <bank>
     <COMPE>374</COMPE>
@@ -7301,8 +7301,8 @@
     <COMPE>533</COMPE>
     <ISPB>22575466</ISPB>
     <Document>22.575.466/0001-58</Document>
-    <LongName>SRM BANK INSTITUIÇÃO DE PAGAMENTO S/A</LongName>
-    <ShortName>SRM BANK</ShortName>
+    <LongName>SRM INSTITUIÇÃO DE PAGAMENTO S.A.</LongName>
+    <ShortName>SRM IP S.A.</ShortName>
     <Network>RSFN</Network>
     <PixType>DRCT</PixType>
     <Charge p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
@@ -7316,7 +7316,7 @@
     <DateOperationStarted>2023-07-17</DateOperationStarted>
     <DatePixStarted>2025-08-04 09:00:00</DatePixStarted>
     <DateRegistered>2023-09-25T12:28:25.1347537Z</DateRegistered>
-    <DateUpdated>2025-08-09T12:08:53.5670405Z</DateUpdated>
+    <DateUpdated>2026-12-16T12:10:19.6129113Z</DateUpdated>
   </bank>
   <bank>
     <COMPE>534</COMPE>
