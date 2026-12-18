@@ -4,6 +4,21 @@
 
 ## Changelog
 
+### 2026-12-18 - [MergeTool](https://github.com/guibranco/BancosBrasileiros-MergeTool)
+
+- Updated 4 banks
+  - 15 - UBS BB CTVM - 02.819.125/0001-73
+    - **LongName** (STR): UBS BB CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS S.A. **->** UBS BB CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.
+    - **ShortName** (STR): UBS BB CCTVM S.A. **->** UBS BB CTVM
+  - 373 - UP.P SEP S.A. - 35.977.097/0001-71
+    - **Products** (CTC): Capital de Giro, Outros Créditos, Pessoal, Troca de Modalidade, Veiculos **->** Consignado, Pessoal
+  - 414 - LEND SCD S.A. - 37.526.080/0001-23
+    - **PixType** (SPI): Null **->** DRCT
+    - **DatePixStarted** (SPI): Null **->** 2027-01-05 10:00:00
+  - 690 - BK IP S.A. - EM LIQUIDACAO EXTRAJUDICIAL - 16.814.330/0001-50
+    - **LongName** (STR): BK INSTITUIÇÃO DE PAGAMENTO S.A. **->** BK INSTITUIÇÃO DE PAGAMENTO S.A. - EM LIQUIDAÇÃO EXTRAJUDICIAL
+    - **ShortName** (STR): BK IP S.A. **->** BK IP S.A. - EM LIQUIDACAO EXTRAJUDICIAL
+
 ### 2026-12-17 - [MergeTool](https://github.com/guibranco/BancosBrasileiros-MergeTool)
 
 - Updated 1 bank
