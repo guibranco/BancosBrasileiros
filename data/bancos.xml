@@ -225,8 +225,8 @@
     <COMPE>015</COMPE>
     <ISPB>02819125</ISPB>
     <Document>02.819.125/0001-73</Document>
-    <LongName>UBS BB CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS S.A.</LongName>
-    <ShortName>UBS BB CCTVM S.A.</ShortName>
+    <LongName>UBS BB CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.</LongName>
+    <ShortName>UBS BB CTVM</ShortName>
     <Network>RSFN</Network>
     <Charge p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
     <CreditDocument p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
@@ -238,7 +238,7 @@
     <LogoUrl>https://cdn.jsdelivr.net/npm/logos-bancos-br@0/logos/png/02819125.png</LogoUrl>
     <DateOperationStarted>2011-03-15</DateOperationStarted>
     <DateRegistered>2021-05-05T09:11:12.7114483-03:00</DateRegistered>
-    <DateUpdated>2026-08-20T12:49:46.1672506Z</DateUpdated>
+    <DateUpdated>2026-12-18T12:10:52.2973595Z</DateUpdated>
   </bank>
   <bank>
     <COMPE>016</COMPE>
@@ -4625,7 +4625,7 @@
     <DateOperationStarted>2020-03-25</DateOperationStarted>
     <DatePixStarted>2024-04-04 10:00:00</DatePixStarted>
     <DateRegistered>2021-05-05T09:11:12.7115121-03:00</DateRegistered>
-    <DateUpdated>2026-12-17T12:09:09.7852815Z</DateUpdated>
+    <DateUpdated>2026-12-18T12:10:54.3394106Z</DateUpdated>
   </bank>
   <bank>
     <COMPE>374</COMPE>
@@ -5447,6 +5447,7 @@
     <LongName>LEND SOCIEDADE DE CRÉDITO DIRETO S.A.</LongName>
     <ShortName>LEND SCD S.A.</ShortName>
     <Network>RSFN</Network>
+    <PixType>DRCT</PixType>
     <Charge p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
     <CreditDocument p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
     <LegalCheque>false</LegalCheque>
@@ -5456,8 +5457,9 @@
     <Url p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
     <LogoUrl p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
     <DateOperationStarted>2021-03-25</DateOperationStarted>
+    <DatePixStarted>2027-01-05 10:00:00</DatePixStarted>
     <DateRegistered>2021-05-05T09:11:12.711514-03:00</DateRegistered>
-    <DateUpdated>2022-10-29T12:07:14.5244799Z</DateUpdated>
+    <DateUpdated>2026-12-18T12:10:53.3992524Z</DateUpdated>
   </bank>
   <bank>
     <COMPE>415</COMPE>
@@ -9896,8 +9898,8 @@
     <COMPE>690</COMPE>
     <ISPB>16814330</ISPB>
     <Document>16.814.330/0001-50</Document>
-    <LongName>BK INSTITUIÇÃO DE PAGAMENTO S.A.</LongName>
-    <ShortName>BK IP S.A.</ShortName>
+    <LongName>BK INSTITUIÇÃO DE PAGAMENTO S.A. - EM LIQUIDAÇÃO EXTRAJUDICIAL</LongName>
+    <ShortName>BK IP S.A. - EM LIQUIDACAO EXTRAJUDICIAL</ShortName>
     <Network>RSFN</Network>
     <PixType>DRCT</PixType>
     <Charge p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
@@ -9911,7 +9913,7 @@
     <DateOperationStarted>2025-04-02</DateOperationStarted>
     <DatePixStarted>2025-04-22 09:10:00</DatePixStarted>
     <DateRegistered>2025-03-27T12:08:46.1786523Z</DateRegistered>
-    <DateUpdated>2025-04-23T12:09:02.6884747Z</DateUpdated>
+    <DateUpdated>2026-12-18T12:10:52.3005207Z</DateUpdated>
   </bank>
   <bank>
     <COMPE>691</COMPE>

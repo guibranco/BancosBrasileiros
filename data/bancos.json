@@ -245,8 +245,8 @@
     "COMPE": "015",
     "ISPB": "02819125",
     "Document": "02.819.125/0001-73",
-    "LongName": "UBS BB CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS S.A.",
-    "ShortName": "UBS BB CCTVM S.A.",
+    "LongName": "UBS BB CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+    "ShortName": "UBS BB CTVM",
     "Network": "RSFN",
     "Type": null,
     "PixType": null,
@@ -263,7 +263,7 @@
     "DateOperationStarted": "2011-03-15",
     "DatePixStarted": null,
     "DateRegistered": "2021-05-05T09:11:12.7114483-03:00",
-    "DateUpdated": "2026-08-20T12:49:46.1672506+00:00"
+    "DateUpdated": "2026-12-18T12:10:52.2973595+00:00"
   },
   {
     "COMPE": "016",
@@ -5263,7 +5263,7 @@
     "DateOperationStarted": "2020-03-25",
     "DatePixStarted": "2024-04-04 10:00:00",
     "DateRegistered": "2021-05-05T09:11:12.7115121-03:00",
-    "DateUpdated": "2026-12-17T12:09:09.7852815+00:00"
+    "DateUpdated": "2026-12-18T12:10:54.3394106+00:00"
   },
   {
     "COMPE": "374",
@@ -6178,7 +6178,7 @@
     "ShortName": "LEND SCD S.A.",
     "Network": "RSFN",
     "Type": null,
-    "PixType": null,
+    "PixType": "DRCT",
     "Charge": null,
     "CreditDocument": null,
     "LegalCheque": false,
@@ -6190,9 +6190,9 @@
     "Url": null,
     "LogoUrl": null,
     "DateOperationStarted": "2021-03-25",
-    "DatePixStarted": null,
+    "DatePixStarted": "2027-01-05 10:00:00",
     "DateRegistered": "2021-05-05T09:11:12.711514-03:00",
-    "DateUpdated": "2022-10-29T12:07:14.5244799+00:00"
+    "DateUpdated": "2026-12-18T12:10:53.3992524+00:00"
   },
   {
     "COMPE": "415",
@@ -11359,8 +11359,8 @@
     "COMPE": "690",
     "ISPB": "16814330",
     "Document": "16.814.330/0001-50",
-    "LongName": "BK INSTITUIÇÃO DE PAGAMENTO S.A.",
-    "ShortName": "BK IP S.A.",
+    "LongName": "BK INSTITUIÇÃO DE PAGAMENTO S.A. - EM LIQUIDAÇÃO EXTRAJUDICIAL",
+    "ShortName": "BK IP S.A. - EM LIQUIDACAO EXTRAJUDICIAL",
     "Network": "RSFN",
     "Type": null,
     "PixType": "DRCT",
@@ -11377,7 +11377,7 @@
     "DateOperationStarted": "2025-04-02",
     "DatePixStarted": "2025-04-22 09:10:00",
     "DateRegistered": "2025-03-27T12:08:46.1786523+00:00",
-    "DateUpdated": "2025-04-23T12:09:02.6884747+00:00"
+    "DateUpdated": "2026-12-18T12:10:52.3005207+00:00"
   },
   {
     "COMPE": "691",
