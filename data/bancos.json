@@ -5263,7 +5263,7 @@
     "DateOperationStarted": "2020-03-25",
     "DatePixStarted": "2024-04-04 10:00:00",
     "DateRegistered": "2021-05-05T09:11:12.7115121-03:00",
-    "DateUpdated": "2026-12-21T12:10:45.2047479+00:00"
+    "DateUpdated": "2026-12-23T12:11:05.6843834+00:00"
   },
   {
     "COMPE": "374",
@@ -12610,13 +12610,16 @@
     "PCR": null,
     "PCRP": null,
     "SalaryPortability": null,
-    "Products": null,
+    "Products": [
+      "Consignado",
+      "Troca de Modalidade"
+    ],
     "Url": null,
     "LogoUrl": null,
     "DateOperationStarted": "2026-02-02",
     "DatePixStarted": null,
     "DateRegistered": "2026-01-27T12:11:33.2913692+00:00",
-    "DateUpdated": "2026-01-27T12:11:33.29139+00:00"
+    "DateUpdated": "2026-12-22T12:10:18.0320519+00:00"
   },
   {
     "COMPE": "775",
