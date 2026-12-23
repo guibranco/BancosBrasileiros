@@ -4,6 +4,14 @@
 
 ## Changelog
 
+### 2026-12-22 - [MergeTool](https://github.com/guibranco/BancosBrasileiros-MergeTool)
+
+- Updated 2 banks
+  - 373 - UP.P SEP S.A. - 35.977.097/0001-71
+    - **Products** (CTC): Capital de Giro, Outros Créditos, Pessoal, Troca de Modalidade, Veiculos **->** Consignado, Pessoal
+  - 774 - MOVA SEP S.A. - 33.959.738/0001-30
+    - **Products** (CTC): Null **->** Consignado, Troca de Modalidade
+
 ### 2026-12-21 - [MergeTool](https://github.com/guibranco/BancosBrasileiros-MergeTool)
 
 - Updated 1 bank
