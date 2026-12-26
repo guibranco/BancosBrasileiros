@@ -4,6 +4,14 @@
 
 ## Changelog
 
+### 2026-12-25 - [MergeTool](https://github.com/guibranco/BancosBrasileiros-MergeTool)
+
+- Updated 2 banks
+  - 373 - UP.P SEP S.A. - 35.977.097/0001-71
+    - **Products** (CTC): Capital de Giro, Outros Créditos, Pessoal, Troca de Modalidade, Veiculos **->** Consignado, Pessoal
+  - 790 - MAX IP - 54.024.532/0001-98
+    - **LogoUrl** (LogosBancosBr): Null **->** https://cdn.jsdelivr.net/npm/logos-bancos-br@0/logos/svg/54024532.svg
+
 ### 2026-12-24 - [MergeTool](https://github.com/guibranco/BancosBrasileiros-MergeTool)
 
 - Updated 2 banks
