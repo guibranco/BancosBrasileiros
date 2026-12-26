@@ -5263,7 +5263,7 @@
     "DateOperationStarted": "2020-03-25",
     "DatePixStarted": "2024-04-04 10:00:00",
     "DateRegistered": "2021-05-05T09:11:12.7115121-03:00",
-    "DateUpdated": "2026-12-24T12:10:35.1939364+00:00"
+    "DateUpdated": "2026-12-25T12:10:13.1844518+00:00"
   },
   {
     "COMPE": "374",
@@ -12927,11 +12927,11 @@
     "SalaryPortability": null,
     "Products": null,
     "Url": null,
-    "LogoUrl": null,
+    "LogoUrl": "https://cdn.jsdelivr.net/npm/logos-bancos-br@0/logos/svg/54024532.svg",
     "DateOperationStarted": "2025-11-12",
     "DatePixStarted": "2025-12-16 10:00:00",
     "DateRegistered": "2025-11-06T12:09:45.8734762+00:00",
-    "DateUpdated": "2025-12-12T12:10:15.0135248+00:00"
+    "DateUpdated": "2026-12-25T12:10:13.2042025+00:00"
   },
   {
     "COMPE": "791",

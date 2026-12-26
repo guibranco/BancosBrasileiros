@@ -4625,7 +4625,7 @@
     <DateOperationStarted>2020-03-25</DateOperationStarted>
     <DatePixStarted>2024-04-04 10:00:00</DatePixStarted>
     <DateRegistered>2021-05-05T09:11:12.7115121-03:00</DateRegistered>
-    <DateUpdated>2026-12-24T12:10:35.1939364Z</DateUpdated>
+    <DateUpdated>2026-12-25T12:10:13.1844518Z</DateUpdated>
   </bank>
   <bank>
     <COMPE>374</COMPE>
@@ -11261,11 +11261,11 @@
     <PCR p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
     <PCRP p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
     <Url p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
-    <LogoUrl p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
+    <LogoUrl>https://cdn.jsdelivr.net/npm/logos-bancos-br@0/logos/svg/54024532.svg</LogoUrl>
     <DateOperationStarted>2025-11-12</DateOperationStarted>
     <DatePixStarted>2025-12-16 10:00:00</DatePixStarted>
     <DateRegistered>2025-11-06T12:09:45.8734762Z</DateRegistered>
-    <DateUpdated>2025-12-12T12:10:15.0135248Z</DateUpdated>
+    <DateUpdated>2026-12-25T12:10:13.2042025Z</DateUpdated>
   </bank>
   <bank>
     <COMPE>791</COMPE>
