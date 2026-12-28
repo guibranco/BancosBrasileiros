@@ -15,6 +15,7 @@ skip_commits:
     - schemas/
     - src/
     - ruby/
+    - rust/
 
 environment:
   nodejs_version: 24
