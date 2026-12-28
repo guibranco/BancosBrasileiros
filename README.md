@@ -115,6 +115,7 @@ Practical implementation examples are available in the [examples](/examples) fol
 | [EmberJS](/examples/emberjs) | `/examples/emberjs/` | <img alt="Ember.js" src="https://img.shields.io/badge/-Emberjs-E04E39?style=flat-square&logo=ember.js&logoColor=white" /> |
 | [PHP](/examples/php) | `/examples/php/` | <img alt="PHP" src="https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white" /> |
 | [Ruby](/examples/ruby) | `/examples/ruby/` | <img alt="Ruby" src="https://img.shields.io/badge/-Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white" /> |
+| [Rust](/examples/rust) | `/examples/rust/` | <img alt="Rust" src="https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white" /> |
 
 </div>
 
@@ -127,9 +128,18 @@ Practical implementation examples are available in the [examples](/examples) fol
 
 [![Crates.io](https://img.shields.io/crates/v/bancos_brasileiros.svg)](https://crates.io/crates/bancos_brasileiros)
 
-```toml
-[dependencies]
-bancos_brasileiros = "5.0.0"
+```bash
+cargo add bancos_brasileiros
+```
+
+```rust
+use bancos_brasileiros::*;
+
+find_bank_by_compe(341); // => Some(Bank { long_name: "ITAÚ UNIBANCO S.A.", .. })
+find_bank_by_ispb("00000000");
+find_bank_by_document("00.000.000/0001-91");
+find_banks_by_pix_type("DRCT");
+search("nubank");
 ```
 
 ### Node.js (NPM)
