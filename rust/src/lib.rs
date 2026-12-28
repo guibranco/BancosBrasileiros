@@ -1,7 +1,9 @@
 mod bank;
+mod normalize;
 
 pub use bank::Bank;
 
+use std::fmt::Display;
 use std::sync::OnceLock;
 
 pub fn all_banks() -> &'static [Bank] {
@@ -10,6 +12,23 @@ pub fn all_banks() -> &'static [Bank] {
         parse(include_str!("../../data/bancos.json"))
             .expect("the embedded data/bancos.json matches the Bank struct")
     })
+}
+
+pub fn find_bank_by_compe(compe: impl Display) -> Option<&'static Bank> {
+    let code = normalize::code(compe, 3)?;
+    all_banks().iter().find(|bank| bank.compe == code)
+}
+
+pub fn find_bank_by_ispb(ispb: impl Display) -> Option<&'static Bank> {
+    let code = normalize::code(ispb, 8)?;
+    all_banks().iter().find(|bank| bank.ispb == code)
+}
+
+pub fn find_bank_by_document(document: &str) -> Option<&'static Bank> {
+    let wanted = normalize::document(document);
+    all_banks()
+        .iter()
+        .find(|bank| normalize::document(&bank.document) == wanted)
 }
 
 fn parse(json: &str) -> serde_json::Result<Vec<Bank>> {

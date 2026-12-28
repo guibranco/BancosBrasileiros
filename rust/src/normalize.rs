@@ -1,0 +1,29 @@
+//! Brings user input to the form used in the data.
+
+use std::fmt::Display;
+
+/// Trims `value` and pads it with zeros up to `width`; `None` when blank.
+pub fn code(value: impl Display, width: usize) -> Option<String> {
+    let value = value.to_string();
+    let value = value.trim();
+    (!value.is_empty()).then(|| format!("{value:0>width$}"))
+}
+
+/// Drops CNPJ punctuation. Letters stay: CNPJs may be alphanumeric since July 2026.
+pub fn document(value: &str) -> String {
+    value
+        .chars()
+        .filter(char::is_ascii_alphanumeric)
+        .map(|c| c.to_ascii_uppercase())
+        .collect()
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn alphanumeric_cnpj_keeps_its_letters() {
+        assert_eq!(document("12.abc.345/01de-35"), "12ABC34501DE35");
+    }
+}
