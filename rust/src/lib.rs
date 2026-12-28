@@ -31,6 +31,34 @@ pub fn find_bank_by_document(document: &str) -> Option<&'static Bank> {
         .find(|bank| normalize::document(&bank.document) == wanted)
 }
 
+pub fn find_banks_by_network(network: &str) -> Vec<&'static Bank> {
+    filter(|bank| bank.network.as_deref() == Some(network))
+}
+
+pub fn find_banks_by_type(bank_type: &str) -> Vec<&'static Bank> {
+    filter(|bank| bank.bank_type.as_deref() == Some(bank_type))
+}
+
+pub fn find_banks_by_pix_type(pix_type: &str) -> Vec<&'static Bank> {
+    filter(|bank| bank.pix_type.as_deref() == Some(pix_type))
+}
+
+pub fn search(term: &str) -> Vec<&'static Bank> {
+    let term = normalize::text(term);
+    if term.is_empty() {
+        return Vec::new();
+    }
+    filter(|bank| {
+        [&bank.long_name, &bank.short_name]
+            .into_iter()
+            .any(|name| normalize::text(name).contains(&term))
+    })
+}
+
+fn filter(matches: impl Fn(&Bank) -> bool) -> Vec<&'static Bank> {
+    all_banks().iter().filter(|bank| matches(bank)).collect()
+}
+
 fn parse(json: &str) -> serde_json::Result<Vec<Bank>> {
     // The file starts with a UTF-8 BOM, which serde_json rejects.
     serde_json::from_str(json.trim_start_matches('\u{feff}'))

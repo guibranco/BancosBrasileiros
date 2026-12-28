@@ -17,7 +17,9 @@ fn loads_every_bank_once() {
 #[test]
 fn round_trip_preserves_every_field() {
     let banks = serde_json::to_value(all_banks()).unwrap();
-    for (bank, original) in banks.as_array().unwrap().iter().zip(source()) {
+    let banks = banks.as_array().unwrap();
+    assert_eq!(banks.len(), source().len());
+    for (bank, original) in banks.iter().zip(source()) {
         assert_eq!(*bank, original);
     }
 }
@@ -26,6 +28,7 @@ fn round_trip_preserves_every_field() {
 fn codes_are_well_formed_and_unique() {
     let is_code = |s: &str, len| s.len() == len && s.bytes().all(|b| b.is_ascii_digit());
     let (mut compes, mut ispbs) = (HashSet::new(), HashSet::new());
+    assert!(!all_banks().is_empty());
     for bank in all_banks() {
         assert!(
             is_code(&bank.compe, 3) && is_code(&bank.ispb, 8),

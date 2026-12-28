@@ -21,6 +21,10 @@ path = "rust/tests/data.rs"
 name = "lookup"
 path = "rust/tests/lookup.rs"
 
+[[test]]
+name = "filters"
+path = "rust/tests/filters.rs"
+
 [dependencies]
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
