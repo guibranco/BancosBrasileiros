@@ -12,10 +12,9 @@ on:
   push:
     branches: [main]
     paths: *paths
-  # The daily update pushes with GITHUB_TOKEN, which does not start push workflows.
-  workflow_run:
-    workflows: [Daily updates]
-    types: [completed]
+  # The daily update (12:00 UTC) pushes with GITHUB_TOKEN, which does not start push workflows.
+  schedule:
+    - cron: '0 13 * * *'
 
 permissions:
   contents: read
