@@ -1,8 +1,11 @@
-// Example code that deserializes and serializes the model.
-// extern crate serde;
-// #[macro_use]
-// extern crate serde_derive;
-// extern crate serde_json;
+// Dependencies: serde (with the "derive" feature) and serde_json.
+//
+// bancos.json starts with a UTF-8 BOM, which serde_json rejects:
+//
+// let json = std::fs::read_to_string("bancos.json").unwrap();
+// let banks: Bank = serde_json::from_str(json.trim_start_matches('\u{feff}')).unwrap();
+
+use serde::{Deserialize, Serialize};
 //
 // use generated_module::[object Object];
 //
@@ -30,33 +33,33 @@ pub struct BankElement {
     #[serde(rename = "Network")]
     pub network: Option<String>,
     #[serde(rename = "Type")]
-    pub type: Option<String>,
+    pub bank_type: Option<String>,
     #[serde(rename = "PixType")]
     pub pix_type: Option<String>,
     #[serde(rename = "Charge")]
-    pub charge: bool,
+    pub charge: Option<bool>,
     #[serde(rename = "CreditDocument")]
-    pub credit_document: bool,
+    pub credit_document: Option<bool>,
     #[serde(rename = "LegalCheque")]
     pub legal_cheque: bool,
     #[serde(rename = "DetectaFlow")]
     pub detecta_flow: bool,
-    #[serde(rename = "Pcr")]
-    pub pcr: bool,
-    #[serde(rename = "Pcrp")]
-    pub pcrp: bool,
+    #[serde(rename = "PCR")]
+    pub pcr: Option<bool>,
+    #[serde(rename = "PCRP")]
+    pub pcrp: Option<bool>,
     #[serde(rename = "SalaryPortability")]
-    pub salary_portability: String,
+    pub salary_portability: Option<String>,
     #[serde(rename = "Products")]
-    pub products: Vec<String>,
+    pub products: Option<Vec<String>>,
     #[serde(rename = "Url")]
     pub url: Option<String>,
     #[serde(rename = "LogoUrl")]
     pub logo_url: Option<String>,
     #[serde(rename = "DateOperationStarted")]
-    pub date_operation_started: String,
+    pub date_operation_started: Option<String>,
     #[serde(rename = "DatePixStarted")]
-    pub date_pix_started: String,
+    pub date_pix_started: Option<String>,
     #[serde(rename = "DateRegistered")]
     pub date_registered: String,
     #[serde(rename = "DateUpdated")]
