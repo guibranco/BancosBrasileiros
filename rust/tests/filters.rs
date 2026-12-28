@@ -57,6 +57,20 @@ fn search_ignores_case_and_accents() {
     assert_eq!(search("credito"), search("CRÉDITO"));
 }
 
+/// Some macOS text writes "ú" as "u" followed by a combining accent.
+#[test]
+fn search_ignores_decomposed_accents() {
+    assert!(compes(search("itau\u{301} unibanco")).contains(&"341".into()));
+}
+
+/// The data has names with repeated spaces, such as "AWX BRASIL  INSTITUICAO DE PAGAMENTO LTDA".
+#[test]
+fn search_ignores_repeated_spaces() {
+    for term in ["awx brasil instituicao", "awx  brasil   instituicao"] {
+        assert!(compes(search(term)).contains(&"786".into()), "{term:?}");
+    }
+}
+
 #[test]
 fn search_looks_at_long_and_short_names() {
     assert!(compes(search("Banco do Brasil S.A.")).contains(&"001".into()));

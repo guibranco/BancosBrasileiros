@@ -105,7 +105,7 @@ pub fn find_banks_by_pix_type(pix_type: &str) -> Vec<&'static Bank> {
     filter(|bank| bank.pix_type.as_deref() == Some(pix_type))
 }
 
-/// Finds the banks whose long or short name contains `term`, ignoring case and accents.
+/// Finds the banks whose long or short name contains `term`, ignoring case, accents and repeated spaces.
 ///
 /// A blank `term` finds nothing.
 ///

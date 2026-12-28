@@ -6,15 +6,6 @@
 // let banks: Bank = serde_json::from_str(json.trim_start_matches('\u{feff}')).unwrap();
 
 use serde::{Deserialize, Serialize};
-//
-// use generated_module::[object Object];
-//
-// fn main() {
-//     let json = r#"{"answer": 42}"#;
-//     let model: [object Object] = serde_json::from_str(&json).unwrap();
-// }
-
-extern crate serde_json;
 
 pub type Bank = Vec<BankElement>;
 

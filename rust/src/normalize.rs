@@ -18,12 +18,16 @@ pub fn document(value: &str) -> String {
         .collect()
 }
 
-/// Trims, lowercases and strips Portuguese accents, so "ITAÚ" and "itau" match.
+/// Lowercases, strips Portuguese accents and collapses spaces, so "ITAÚ" and "itau" match.
 pub fn text(value: &str) -> String {
     value
-        .trim()
+        .split_whitespace()
+        .collect::<Vec<_>>()
+        .join(" ")
         .to_lowercase()
         .chars()
+        // Combining accents, as in "u\u{301}".
+        .filter(|c| !('\u{300}'..='\u{36f}').contains(c))
         .map(|c| match c {
             'á' | 'à' | 'â' | 'ã' | 'ä' => 'a',
             'é' | 'è' | 'ê' | 'ë' => 'e',

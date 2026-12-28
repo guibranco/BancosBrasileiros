@@ -140,7 +140,7 @@ find_bank_by_compe(341); // => Some(Bank { long_name: "ITAÚ UNIBANCO S.A.", .. 
 find_bank_by_ispb("00000000");
 find_bank_by_document("00.000.000/0001-91");
 find_banks_by_pix_type("DRCT");
-search("nubank");
+search("itau");
 ```
 
 ### Node.js (NPM)

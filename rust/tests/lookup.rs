@@ -26,10 +26,10 @@ fn finds_by_ispb_with_or_without_leading_zeros() {
 fn invalid_codes_find_nothing() {
     for code in ["", "   ", "abc", "0001", "-1", "000000000"] {
         assert_eq!(find_bank_by_compe(code), None, "{code:?}");
-        assert_eq!(find_bank_by_ispb(format!("{code}x")), None, "{code:?}");
     }
-    assert_eq!(find_bank_by_ispb(""), None);
-    assert_eq!(find_bank_by_ispb("   "), None);
+    for code in ["", "   ", "abc", "-60701190", "+60701190", "060701190"] {
+        assert_eq!(find_bank_by_ispb(code), None, "{code:?}");
+    }
     assert_eq!(find_bank_by_compe(-1), None);
 }
 
