@@ -1,11 +1,22 @@
- [package]
- name = "bancos_brasileiros"
- version = "6.3.0"
- authors = ["Guilherme Branco Stracini <opensource@straccini.com>"]
- edition = "2021"
- description = "Brazilian commercial banks list"
- license = "MIT OR Apache-2.0"
- repository = "https://github.com/username/repository"
+[package]
+name = "bancos_brasileiros"
+version = "6.3.0"
+authors = ["Guilherme Branco Stracini <opensource@straccini.com>"]
+edition = "2021"
+rust-version = "1.71"
+description = "Brazilian commercial banks list (COMPE, ISPB, CNPJ, PIX and more)"
+license = "Unlicense"
+repository = "https://github.com/guibranco/BancosBrasileiros"
+keywords = ["bank", "brazil", "compe", "ispb", "pix"]
+include = ["/rust/src/**", "/data/bancos.json", "/LICENSE"]
 
- [dependencies]
- # Add any crate dependencies here
+[lib]
+path = "rust/src/lib.rs"
+
+[[test]]
+name = "data"
+path = "rust/tests/data.rs"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

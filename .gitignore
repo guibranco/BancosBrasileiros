@@ -392,3 +392,7 @@ composer.lock
 *.gem
 .bundle/
 coverage/
+
+### Rust ###
+/target/
+/Cargo.lock
