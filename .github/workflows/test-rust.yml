@@ -12,6 +12,10 @@ on:
   push:
     branches: [main]
     paths: *paths
+  # The daily update pushes with GITHUB_TOKEN, which does not start push workflows.
+  workflow_run:
+    workflows: [Daily updates]
+    types: [completed]
 
 permissions:
   contents: read
@@ -48,6 +52,8 @@ jobs:
         with:
           persist-credentials: false
 
+      # Stable Cargo understands the setting below, and Cargo 1.71 does not. Because of rust-version,
+      # it also writes a lockfile that 1.71 can read (version 3, not 4).
       - name: Pick dependencies that support the minimum version
         run: cargo generate-lockfile
         env:

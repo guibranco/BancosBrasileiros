@@ -21,7 +21,7 @@ let bank = find_bank_by_compe(341).expect("COMPE 341 is in the list");
 assert_eq!(bank.long_name, "ITAÚ UNIBANCO S.A.");
 assert_eq!(bank.ispb, "60701190");
 
-// Case and accents do not matter.
+// Case and Portuguese accents do not matter.
 assert!(search("itau unibanco").contains(&bank));
 
 // Banks that take part in PIX directly.

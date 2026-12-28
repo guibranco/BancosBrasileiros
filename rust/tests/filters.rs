@@ -54,7 +54,11 @@ fn search_ignores_case_and_accents() {
     for term in ["itau unibanco", "ITAÚ UNIBANCO", " Itaú Unibanco "] {
         assert!(compes(search(term)).contains(&"341".into()), "{term:?}");
     }
-    assert_eq!(search("credito"), search("CRÉDITO"));
+    // 104 is "Caixa Econômica Federal".
+    for term in ["economica", "ECONÔMICA"] {
+        assert!(compes(search(term)).contains(&"104".into()), "{term:?}");
+    }
+    assert_eq!(search("economica"), search("ECONÔMICA"));
 }
 
 /// Some macOS text writes "ú" as "u" followed by a combining accent.
