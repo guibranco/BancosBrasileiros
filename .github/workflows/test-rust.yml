@@ -1,0 +1,65 @@
+name: Test Rust crate
+
+on:
+  pull_request:
+    paths: &paths
+      - 'rust/**'
+      - 'examples/rust/**'
+      - 'schemas/rust.rs'
+      - 'data/bancos.json'
+      - 'Cargo.toml'
+      - '.github/workflows/test-rust.yml'
+  push:
+    branches: [main]
+    paths: *paths
+  # The daily update (12:00 UTC) pushes with GITHUB_TOKEN, which does not start push workflows.
+  schedule:
+    - cron: '0 13 * * *'
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      RUSTDOCFLAGS: -D warnings
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Formatting
+        run: cargo fmt --check
+
+      - name: Lint
+        run: cargo clippy --all-targets -- -D warnings
+
+      - name: Test
+        run: cargo test
+
+      - name: Documentation
+        run: cargo doc --no-deps
+
+      - name: Package
+        run: cargo package
+
+  minimum-version:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      # Stable Cargo understands the setting below, and Cargo 1.71 does not. Because of rust-version,
+      # it also writes a lockfile that 1.71 can read (version 3, not 4).
+      - name: Pick dependencies that support the minimum version
+        run: cargo generate-lockfile
+        env:
+          CARGO_RESOLVER_INCOMPATIBLE_RUST_VERSIONS: fallback
+
+      # Keep in step with rust-version in Cargo.toml.
+      - name: Test on the minimum version
+        run: |
+          rustup toolchain install 1.71 --profile minimal
+          cargo +1.71 test --locked
